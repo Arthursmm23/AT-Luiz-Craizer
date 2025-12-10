@@ -1,0 +1,16 @@
+[
+  {
+    "id":1,
+    "title":"Stranger Things",
+    "year":2016,
+    "seasons":4,
+    "episodes":42
+  },
+  {
+    "id":2,
+    "title":"The Crown",
+    "year":2016,
+    "seasons":6,
+    "episodes":60
+  }
+]
